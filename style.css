@@ -1,0 +1,44 @@
+html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #0b0f17;
+}
+
+canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+#tip {
+    position: fixed;
+    display: none;
+    pointer-events: none;
+
+    background: #0f172a;
+    color: #e2e8f0;
+
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,.1);
+
+    font: 12px/1.5 monospace;
+
+    width: 400px;          /* шире */
+    max-width: 90vw;
+
+    white-space: pre-wrap; /* переносы */
+    word-break: break-all; /* перенос длинной бинарной строки */
+}
+
+#hud {
+    position: fixed;
+    left: 10px;
+    top: 10px;
+    color: #94a3b8;
+    font: 12px system-ui;
+    background: rgba(0,0,0,.4);
+    padding: 6px 10px;
+    border-radius: 8px;
+}
