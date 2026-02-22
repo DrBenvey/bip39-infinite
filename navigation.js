@@ -6,6 +6,7 @@
 // ============================================
 
 const nav = document.createElement("div");
+nav.id = "navigation-container";
 document.body.appendChild(nav);
 
 nav.innerHTML = `

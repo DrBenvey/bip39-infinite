@@ -2,6 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>BIP39 Infinite Field</title>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="./favicon.ico" sizes="any">
@@ -14,5 +15,20 @@
 
 <script type="module" src="app.js"></script>
 <script type="module" src="navigation.js"></script>
+<!-- Mobile layer loads only on touch devices -->
+<script>
+(function(){
+  const isMobile =
+    'ontouchstart' in window ||
+    navigator.maxTouchPoints > 0;
+
+  if (isMobile) {
+    const s = document.createElement('script');
+    s.type = 'module';
+    s.src = 'mobile.js';
+    document.body.appendChild(s);
+  }
+})();
+</script>
 </body>
 </html>

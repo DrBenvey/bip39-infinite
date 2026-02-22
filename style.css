@@ -42,3 +42,25 @@ canvas {
     padding: 6px 10px;
     border-radius: 8px;
 }
+
+@media (max-width: 768px) {
+
+  #navigation-container {
+    left: 10px !important;
+    right: 10px !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+
+  #navigation-container input {
+    width: 100% !important;
+    font-size: 16px;
+  }
+
+  #navigation-container button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+  }
+
+}
