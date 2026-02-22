@@ -43,24 +43,40 @@ canvas {
     border-radius: 8px;
 }
 
+
 @media (max-width: 768px) {
+
+  body {
+    padding-top: env(safe-area-inset-top);
+  }
 
   #navigation-container {
     left: 10px !important;
     right: 10px !important;
     width: auto !important;
-    max-width: none !important;
+  }
+
+  #navigation-container > div {
+    flex-direction: column !important;
+    gap: 10px !important;
   }
 
   #navigation-container input {
     width: 100% !important;
-    font-size: 16px;
+    font-size: 16px !important;
   }
 
   #navigation-container button {
-    width: 100%;
-    padding: 12px;
-    font-size: 16px;
+    width: 100% !important;
+    padding: 14px !important;
+    font-size: 16px !important;
+  }
+
+  #tip {
+    left: 10px !important;
+    right: 10px !important;
+    width: auto !important;
+    max-width: none !important;
   }
 
 }

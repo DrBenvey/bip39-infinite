@@ -128,7 +128,8 @@ if (!isMobile) {
     tip.textContent = text;
     tip.style.display = "block";
     tip.style.left = "10px";
-    tip.style.top = "80px";
+    tip.style.right = "10px";
+    tip.style.top = "120px";
 
   });
 
